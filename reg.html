@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>paaji_mess_regpage</title>
+    <style>
+        .submitButton{
+            text-align: center;
+        }
+    body{
+        background: lightblue;
+        font-size: larger;
+        font-style:italic;
+    }
+    table{
+        color: white;
+        border-color:black;
+        margin-top: 90px;
+        
+    }
+    #btn{
+        background: rgb(240, 243, 236);
+        height: 35px;
+        width: 90px;
+        border-radius: 25%;
+    }
+    /* Styles the list items */
+/* Styling the nav container */
+.main-nav {
+  background-color: #333; /* A sleek, dark background color */
+  padding: 15px 0; /* Adds vertical space inside the nav bar */
+  font-family: sans-serif; /* A clean, easy-to-read font */
+}
+
+/* Removes default list styles */
+.main-nav ul {
+  list-style-type: none; /* Gets rid of the bullet points */
+  margin: 0;
+  padding: 0;
+  display: flex; /* Arranges the list items horizontally */
+  justify-content: center; /* Centers the links horizontally */
+}
+
+/* Styles the list items */
+.main-nav li {
+  margin: 0 40px;
+   /* Adds space between the links */
+}
+
+/* Styles the anchor tags (the links themselves) */
+.main-nav a {
+  color: white; /* White text color */
+  text-decoration: none; /* Removes the underline from links */
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.2s ease; /* Smooth color transition on hover */
+}
+
+/* Hover effect */
+.main-nav a:hover {
+  color: #00b894; /* Changes link color to a vibrant green on hover */
+}
+
+    </style>
+</head>
+
+<body>
+    
+    <nav class="main-nav">
+  <ul>
+    <li><a href="reg.html">Home</a></li>
+    <li><a href="reg.html">Registration</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav><br>
+<form action="/post" method="post">
+    <table border="2" align="center" >
+        <tr>
+    <td>First Name<td> <input required placeholder="firstname"  name="firstname" type="text"></td></tr>
+    <td>Last Name <td> <input placeholder="lastname" id="lastname" name="lastname" type="text"></td></tr>
+
+    <td>Email Address<td>  <input required placeholder="email id"email" name="email" address" type="text"></td></tr>
+
+    <td>Password<td>  <input required type="text" id="password" name="password" placeholder="password"></td></tr>
+
+    <td> Confirm Password <td> <input  required id="confirm_password" name="confirm password" type="text" placeholder="confirm password"></td></tr>
+
+    <td>Gender</td> <td> Male <input required type="radio"  value="male" name="gender" id="male" for="male"> 
+         Female <input value="female" type="radio"  id="female" name="gender" for="female"> </td></tr>    </td>
+<tr><td align="center" colspan="2"><input id="btn" type="submit">  </td></tr>        </table>
+</form>
+</form>
+</body>
+</html>
