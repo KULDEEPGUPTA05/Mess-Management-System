@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services | Paaji Mess</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f1f1;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .meal-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .meal-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 300px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .meal-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .meal-card.active {
+      border: 2px solid #00b894;
+    }
+
+    .meal-title {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .meal-price {
+      font-size: 18px;
+      color: #00b894;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .meal-desc {
+      font-size: 15px;
+      color: #555;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      background-color: #333;
+      color: white;
+      text-align: center;
+    }
+
+    .submit-btn {
+      background-color: #00b894;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-top: 20px;
+      width: 200px;
+      text-align: center;
+      margin-left: 43%; 
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Paaji Mess - Our Services</h1>
+</header>
+<form action="" method="post"></form>
+<div class="container">
+  <h2>Choose Your Meal Plan</h2>
+  <div class="meal-options">
+
+    <div class="meal-card" name="1-TimeMeal" onclick="selectCard(this, '1-Time Meal')">
+      <div class="meal-title">1-Time Meal</div>
+      <div class="meal-price">₹1500/Month</div>
+      <div class="meal-desc">
+        Includes <strong>Lunch or Dinner</strong><br>
+        -  Roti<br>
+        -  Veg Curry<br>
+        - Dal & Rice<br>
+        - Salad / Pickle
+      </div>
+    </div>
+
+    <div class="meal-card" name="2-TimeMeal" onclick="selectCard(this, '2-Time Meal')">
+      <div class="meal-title">2-Time Meal</div>
+      <div class="meal-price">₹3000/Month</div>
+      <div class="meal-desc">
+        Includes <strong>Lunch + Dinner</strong><br>
+        -  Roti<br>
+        - Veg Curry<br>
+        - Dal & Rice (Both times)<br>
+        - Sweet (at Dinner)
+      </div>
+    </div>
+
+    <div class="meal-card" name="3-TimeMeal" onclick="selectCard(this, '3-Time Meal')">
+      <div class="meal-title">3-Time Meal</div>
+      <div class="meal-price">₹4000/Month</div>
+      <div class="meal-desc">
+        Includes <strong>Breakfast + Lunch + Dinner</strong><br>
+        - Breakfast: Poha / Idli / Paratha<br>
+        - Lunch: Roti, Dal, Curry, Rice<br>
+        - Dinner: Roti, Rice, Sabzi, Sweet
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<input type="button" class="submit-btn" value="SUBMIT" onclick="submitMealPlan()">
+
+<footer>
+  &copy; 2025 Paaji Mess | Delicious. Hygienic. Affordable.
+</footer>
+
+<script>
+  // Declare a variable to store the selected meal plan
+  let selectedMealPlan = '';
+
+  // Highlight selected card and store the selected plan
+  function selectCard(card, plan) {
+    const cards = document.querySelectorAll('.meal-card');
+    cards.forEach(c => c.classList.remove('active'));
+    card.classList.add('active');
+    selectedMealPlan = plan;  // Store the selected meal plan in the variable
+  }
+
+  // Handle the submit button click
+  function submitMealPlan() {
+    if (selectedMealPlan) {
+      // Redirect to the homepage after submission
+      window.location.href = "home.html";  // Change 'index.html' to your home page file name
+    } else {
+      alert('Please select a meal plan first.');
+    }
+  }
+  
+</script>
+
+</body>
+</html>

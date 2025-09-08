@@ -24,10 +24,14 @@ const userschema=new mongoose.Schema({
     email:String,
     password:String,
     confirm_password:String,
-    gender:String
+    gender:String,
+    services:String
 })
 const Users = mongoose.model("data",userschema);
+app.post('/services',(req,res)=>{
+    const{}
 
+})
 app.post('/post',(req,res)=>{
     const {firstname,lastname,email,password,
         confirm_password,gender} = req.body
@@ -48,6 +52,10 @@ res.send("form Submit sucessful")
 
  app.get('/',(req,res)=>{
             res.sendFile(path.join(__dirname,'reg.html'))    
+
+ })
+  app.get('/',(req,res)=>{
+            res.sendFile(path.join(__dirname,'services.html'))    
 
  })
  app.listen(port,()=>{

@@ -17,9 +17,22 @@
     table{
         color: white;
         border-color:black;
-        margin-top: 90px;
-        
+        border: 3px solid black;  /* Define border width and color */
+         margin: 50px auto;
+         max-width: 600px;
+              
     }
+    td {
+            padding: 14px;
+        }
+    footer {
+      margin-top: 90px;
+      padding: 20px;
+      background-color: #333;
+      color: white;
+      text-align: center;
+    }
+
     #btn{
         background: rgb(240, 243, 236);
         height: 35px;
@@ -38,7 +51,7 @@
 .main-nav ul {
   list-style-type: none; /* Gets rid of the bullet points */
   margin: 0;
-  padding: 0;
+  padding: 3px;
   display: flex; /* Arranges the list items horizontally */
   justify-content: center; /* Centers the links horizontally */
 }
@@ -70,14 +83,14 @@
     
     <nav class="main-nav">
   <ul>
-    <li><a href="reg.html">Home</a></li>
+    <li><a href="home.html">Home</a></li>
     <li><a href="reg.html">Registration</a></li>
-    <li><a href="#">Services</a></li>
-    <li><a href="#">Contact</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
   </ul>
 </nav><br>
-<form action="/post" method="post">
-    <table border="2" align="center" >
+<form action="http://localhost:3020/post" method="post">
+    <table border=""  align="center" >
         <tr>
     <td>First Name<td> <input required placeholder="firstname"  name="firstname" type="text"></td></tr>
     <td>Last Name <td> <input placeholder="lastname" id="lastname" name="lastname" type="text"></td></tr>
@@ -91,6 +104,10 @@
     <td>Gender</td> <td> Male <input required type="radio"  value="male" name="gender" id="male" for="male"> 
          Female <input value="female" type="radio"  id="female" name="gender" for="female"> </td></tr>    </td>
 <tr><td align="center" colspan="2"><input id="btn" type="submit">  </td></tr>        </table>
+
+<footer>
+  &copy; 2025 Paaji Mess | Delicious. Hygienic. Affordable.
+</footer>
 </form>
 </form>
 </body>
